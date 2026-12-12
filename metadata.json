@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "Kuningizni rejalashtirish, vazifalarni tartibga solish va kunlik samaradorlikni kuzatish uchun zamonaviy shaxsiy boshqaruv platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
